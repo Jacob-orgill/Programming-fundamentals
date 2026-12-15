@@ -33,7 +33,7 @@ protected:
 		int x;
 		int y;
 	};
-	int Z
+	int Z;
 	int Alpha = 0;
 	int Red = 0;
 	int Green = 0;
